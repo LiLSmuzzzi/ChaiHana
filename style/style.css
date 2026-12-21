@@ -567,3 +567,40 @@ body {
     padding-right: 30px;
     font-size: 15px;
 }
+
+/* ============================================================
+   Лабораторная 5 (JavaScript): формы и кнопки-отправка.
+   Эти правила не меняют внешний вид сайта — они только
+   сбрасывают стандартное оформление браузера у кнопок,
+   чтобы кнопка выглядела точно как прежняя ссылка-кнопка.
+   ============================================================ */
+
+/* Форма не создаёт собственный блок: её поля и кнопка
+   располагаются там же, где раньше располагались div-ы */
+.rg-form {
+    display: contents;
+}
+
+/* Сброс стандартного оформления кнопки-ссылки */
+button.clean {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+/* Сброс стандартного оформления кнопки .rg3 (ВОЙТИ / СОЗДАТЬ) */
+button.rg3 {
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    -webkit-appearance: none;
+    appearance: none;
+    display: block;
+    text-align: center;
+}
