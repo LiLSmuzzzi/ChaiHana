@@ -7,6 +7,25 @@
     <title>Чайный пьяница</title>
     <link rel="icon" type="image/png" href="images/Лого.png">
     <link rel="stylesheet" href="style/style.css">
+    <!-- SweetAlert2 — всплывающие сообщения -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script>
+        (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+        (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+        ym(115236780, "init", {
+            clickmap:true,
+            trackLinks:true,
+            accurateTrackBounce:true,
+            webvisor:true
+        });
+    </script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/00000000" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+    <!-- /Yandex.Metrika counter -->
 
 </head>
 <body>
@@ -32,13 +51,15 @@
                 <div class="rg">
 
                     <div class="rg1"><p>РЕГИСТРАЦИЯ</p></div>
-                    <div class="rg2">
-                        <input type="text" placeholder="Имя" class="inp2">
-                        <input type="text" placeholder="Фамилия" class="inp2">
-                        <input type="text" placeholder="Отчество" class="inp2">
-                        <input type="text" placeholder="Номер телефона" class="inp2">
-                    </div>
-                    <div class="rg3"><a href="kabinet.html" class="clean"><p class="tx6">СОЗДАТЬ</p></a></div>
+                    <form class="rg-form" id="reg-form" name="reg" data-next="kabinet.html" novalidate>
+                        <div class="rg2">
+                            <input type="text" placeholder="Имя" class="inp2" name="name">
+                            <input type="text" placeholder="Фамилия" class="inp2" name="surname">
+                            <input type="text" placeholder="Отчество" class="inp2" name="patronymic">
+                            <input type="text" placeholder="Номер телефона" class="inp2" name="phone">
+                        </div>
+                        <button type="submit" class="rg3"><p class="tx6">СОЗДАТЬ</p></button>
+                    </form>
                     <a href="log.html" class="clean"><p class="tx7">Уже есть аккаунт</p></a>
 
                 </div>
@@ -69,5 +90,10 @@
 
 
     </div>
+    <!-- Bootstrap 4 (JS): jQuery, Popper, Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+    <script src="js/site.js"></script>
 </body>
 </html>
